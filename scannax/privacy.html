@@ -19,9 +19,9 @@
   <main class="wrap">
     <div class="card">
       <h1>Privacy Policy</h1>
-      <p class="muted">Scannax – PDF Scanner &amp; OCR · Last updated: 11 October 2026</p>
+      <p class="muted">Scannax – PDF Scanner &amp; OCR · Last updated: 28 November 2026</p>
 
-      <p>This policy explains what data the Scannax mobile app ("Scannax", "the app", "we") handles and why. In short: <strong>your documents stay on your device.</strong> Scannax has no user accounts and no servers of its own, and we never receive your documents, photos or the text in them. The app is free and shows ads from Google AdMob; the ads are the only part of the app that uses the internet.</p>
+      <p>This policy explains what data the Scannax mobile app ("Scannax", "the app", "we") handles and why. In short: <strong>your documents stay on your device.</strong> Scannax has no user accounts and no servers of its own, and we never receive your documents, photos or the text in them. The app is free and shows ads from Google AdMob. It also offers one optional, one-time in-app purchase, <strong>Scannax Pro</strong>, which is handled entirely by Google Play. Ads and the Pro purchase are the only parts of the app that use the internet.</p>
 
       <h2>1. Your documents and scans</h2>
       <ul>
@@ -30,19 +30,21 @@
         <li>Your documents leave your device only when you choose to: for example when you tap Share, Save to device, Save to Gallery, Print or Back up. Where they go is up to you.</li>
         <li>Android's automatic cloud backup is turned off for Scannax, so your documents are not copied to your Google account. Scannax's own backup creates a file that you save where you choose, optionally protected with a password.</li>
         <li>The optional private vault encrypts documents on your device. The encryption key stays in your device's secure storage.</li>
+        <li>Whether you own Scannax Pro is remembered in your device's secure storage so Pro works offline.</li>
       </ul>
 
       <h2>2. Permissions</h2>
       <ul>
-        <li><strong>Camera</strong> – to scan documents. Used only while you are scanning.</li>
+        <li><strong>Camera</strong> – to scan documents and, with Scannax Pro, to read QR codes and barcodes. Used only while one of these screens is open.</li>
         <li><strong>Photos and files</strong> – only the images or PDFs you pick are opened, through your phone's own picker.</li>
         <li><strong>Save to Gallery</strong> – on Android 10 and older, storage permission is used only to save pages you choose into a "Scannax" album.</li>
         <li><strong>Fingerprint or face unlock</strong> – only if you turn on App lock. Your biometric data is handled by your phone and is never available to Scannax.</li>
-        <li><strong>Internet</strong> – used by the advertising SDK (see below). Scannax does not use it to send your documents.</li>
+        <li><strong>Internet</strong> – used by the advertising SDK and by Google Play to process and restore the Pro purchase (see below). Scannax does not use it to send your documents.</li>
+        <li><strong>Google Play billing</strong> (<code>com.android.vending.BILLING</code>) – lets the app open Google Play's own purchase screen for Scannax Pro.</li>
       </ul>
 
       <h2>3. Advertising (Google AdMob)</h2>
-      <p>Scannax shows ads provided by Google AdMob. To show and measure ads, the Google Mobile Ads SDK may collect and share, under Google's own policies:</p>
+      <p>If you have not bought Scannax Pro, Scannax shows ads provided by Google AdMob: banners on some screens and occasional full-screen ads after you finish a task. To show and measure ads, the Google Mobile Ads SDK may collect and share, under Google's own policies:</p>
       <ul>
         <li>Device identifiers such as the advertising ID,</li>
         <li>Approximate location derived from your IP address,</li>
@@ -50,27 +52,42 @@
       </ul>
       <p>This data is used for advertising, analytics and fraud prevention, and is encrypted in transit. It does <strong>not</strong> include your documents or their content.</p>
       <p>Where the law requires it (for example in the European Economic Area, the United Kingdom and some US states), Scannax asks for your consent before any ad is requested, using Google's consent form. You can change your choice at any time in the app under <em>Settings › Ad privacy choices</em>. You can also reset or delete your advertising ID in your phone's settings.</p>
+      <p>With Scannax Pro, no ads are shown and the app does not start the advertising SDK.</p>
       <p>Learn more: <a href="https://policies.google.com/technologies/partner-sites">How Google uses information from apps that use its services</a> and <a href="https://policies.google.com/privacy">Google Privacy Policy</a>.</p>
 
-      <h2>4. Google services on your device</h2>
+      <h2>4. In-app purchase (Scannax Pro)</h2>
+      <p>Scannax Pro is an optional, one-time purchase. It removes ads and unlocks the QR &amp; barcode scanner, Read aloud, Long image, Book mode, Export to Word, password-protected PDFs and watermarks &amp; page numbers. It is not a subscription. The purchase is made through <strong>Google Play Billing</strong>:</p>
+      <ul>
+        <li>Your payment details are entered in Google Play's own purchase screen. Scannax and we never see your card number or other payment information.</li>
+        <li>After a purchase, Google Play tells the app on your device which product you own (the Pro product ID, order number and purchase status), so the app can unlock Pro and confirm the purchase to Google. This happens on your device; the app does not send it to us.</li>
+        <li>To restore Pro on a new or reset phone, and to check that the purchase is still valid (for example after a refund), the app asks Google Play which purchases belong to the Google account signed in on the device.</li>
+        <li>As the seller, we receive the order records Google Play provides to developers (such as the order number, date, product, price, country and order status), which we use only for refunds, customer support, accounting and tax obligations.</li>
+      </ul>
+      <p>Google processes purchase information under the <a href="https://payments.google.com/payments/apis-secure/u/0/get_legal_document?ldo=0&amp;ldt=privacynotice">Google Payments Privacy Notice</a> and the <a href="https://policies.google.com/privacy">Google Privacy Policy</a>. Refund requests are handled through Google Play.</p>
+
+      <h2>5. Google services and other features on your device</h2>
       <p>Text recognition uses Google ML Kit, which runs on your device. The optional "Smart Scan" mode uses the document scanner built into Google Play services. These Google components may send Google limited, anonymous usage and diagnostic information under the Google Privacy Policy; they do not send your documents or recognised text.</p>
+      <ul>
+        <li><strong>QR &amp; barcode scanner (Pro)</strong> – codes are read on your device with Google ML Kit. Scannax does not keep a history of scanned codes, and nothing is opened until you tap an action such as "Open link"; that link then opens in the app you choose, under that site's or app's own privacy policy. "Search product" opens a Google web search for the barcode number.</li>
+        <li><strong>Read aloud (Pro)</strong> – uses your phone's own text-to-speech engine (for example Speech Services by Google). Scannax passes the text only to that engine on your device; whether the engine works offline depends on the voices installed on your phone and its own settings.</li>
+      </ul>
 
-      <h2>5. Data we collect</h2>
-      <p>We, the developer of Scannax, do not collect, store or sell any personal data. We have no account system, analytics service or server that receives information from the app.</p>
+      <h2>6. Data we collect</h2>
+      <p>We, the developer of Scannax, do not collect, store or sell any personal data. We have no account system, analytics service or server that receives information from the app. The only information we receive is the Google Play order record described in section 4, and only if you buy Scannax Pro.</p>
 
-      <h2>6. Data retention and deletion</h2>
-      <p>Your documents remain on your device until you delete them. Deleted documents go to <em>Recently deleted</em> and are removed permanently after the period set in the app, or straight away if you empty it. Uninstalling Scannax removes all of its data from your device, so make a backup first if you want to keep your documents.</p>
+      <h2>7. Data retention and deletion</h2>
+      <p>Your documents remain on your device until you delete them. Deleted documents go to <em>Recently deleted</em> and are removed permanently after the period set in the app, or straight away if you empty it. Uninstalling Scannax removes all of its data from your device, so make a backup first if you want to keep your documents. Your Pro purchase stays linked to your Google account and can be restored after reinstalling with <em>Restore purchase</em>. Google Play order records are kept as long as required for accounting and tax purposes.</p>
 
-      <h2>7. Children</h2>
+      <h2>8. Children</h2>
       <p>Scannax is a general productivity app and is not directed at children under 13. We do not knowingly collect personal information from children.</p>
 
-      <h2>8. Security</h2>
+      <h2>9. Security</h2>
       <p>Your documents are kept in the app's private storage, which other apps cannot read. You can add App lock, screenshot blocking, password-protected PDFs, an encrypted vault and password-protected backups for extra protection.</p>
 
-      <h2>9. Changes to this policy</h2>
+      <h2>10. Changes to this policy</h2>
       <p>If this policy changes, the updated version will be posted on this page with a new "Last updated" date.</p>
 
-      <h2>10. Contact</h2>
+      <h2>11. Contact</h2>
       <p>Questions about this policy or your privacy: <a href="mailto:christakyea123@gmail.com">christakyea123@gmail.com</a></p>
     </div>
   </main>
