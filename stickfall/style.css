@@ -1,0 +1,104 @@
+:root {
+  --bg: #fbf3f0;
+  --surface: #ffffff;
+  --text: #24100f;
+  --muted: #7a5450;
+  --brand: #c8361a;
+  --accent: #6aa516;
+  --border: #f0d6cf;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --bg: #0b0a0e;
+    --surface: #17121a;
+    --text: #f2eee8;
+    --muted: #b7a6a8;
+    --brand: #ff7a45;
+    --accent: #b6ff3a;
+    --border: #35222a;
+  }
+}
+
+* { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  background: var(--bg);
+  color: var(--text);
+  font: 16px/1.65 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+}
+
+a { color: var(--brand); }
+
+.wrap {
+  max-width: 760px;
+  margin: 0 auto;
+  padding: 0 16px;
+}
+
+header {
+  background: linear-gradient(135deg, #2a0a12, #8a1a0c 55%, #ff5a1f);
+  color: #fff;
+  padding: 20px 0;
+}
+
+header .wrap {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+header img { width: 44px; height: 44px; border-radius: 10px; }
+
+header a {
+  color: #fff;
+  text-decoration: none;
+  font-weight: 800;
+  font-size: 1.25rem;
+  letter-spacing: 0.5px;
+}
+
+main { padding: 32px 0 48px; }
+
+.card {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 14px;
+  padding: 24px;
+}
+
+h1 { font-size: 1.9rem; line-height: 1.25; margin: 0 0 8px; }
+h2 { font-size: 1.2rem; margin: 28px 0 8px; }
+.muted { color: var(--muted); }
+.tagline { color: var(--accent); font-weight: 800; letter-spacing: 2px; margin: 0 0 8px; }
+
+.hero { text-align: center; padding: 16px 0 8px; }
+.hero img { width: 128px; height: 128px; border-radius: 28px; box-shadow: 0 10px 30px rgba(255, 90, 31, 0.45); }
+
+ul { padding-left: 1.2em; }
+li { margin: 4px 0; }
+
+.links { display: flex; flex-wrap: wrap; gap: 12px; justify-content: center; margin-top: 20px; }
+.button {
+  display: inline-block;
+  padding: 10px 18px;
+  border-radius: 999px;
+  border: 1px solid var(--brand);
+  text-decoration: none;
+  font-weight: 600;
+}
+
+.shots {
+  display: flex;
+  gap: 12px;
+  overflow-x: auto;
+  padding: 4px 0 12px;
+}
+.shots img { height: 240px; border-radius: 12px; border: 1px solid var(--border); flex: none; }
+
+footer {
+  border-top: 1px solid var(--border);
+  padding: 20px 0 32px;
+  font-size: 0.9rem;
+}
